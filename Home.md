@@ -1,17 +1,17 @@
-Welcome to the xls-time-tracker wiki!
+# ![](https://raw.githubusercontent.com/KeyboardPlaying/xls-time-tracker/master/doc/icons/timetracker-32.png) xls-time-tracker
 
 :construction: This is all under construction, thank you for your understanding
 
-# How to use the tracker
+## How to use the tracker
 
 :construction:
 
-# Contributing to the project
+## Contributing to the project
 
-## [The construct](The_construct)
+### [The construct](The_construct)
 
 If you wish to fork and edit the time tracker, this utility will be your best friend.
 
-## Updating the tracker
+### [Work recommendations](Work_recommendations)
 
-:construction:
+Some guidelines for modifying the tracker.
