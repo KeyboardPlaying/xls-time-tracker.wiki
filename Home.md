@@ -8,7 +8,7 @@ Welcome to the xls-time-tracker wiki!
 
 # Contributing to the project
 
-## [The construct](The\ construct.md)
+## [The construct](The_construct)
 
 If you wish to fork and edit the time tracker, this utility will be your best friend.
 
