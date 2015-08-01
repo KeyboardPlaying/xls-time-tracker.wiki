@@ -12,6 +12,6 @@
 
 If you wish to fork and edit the time tracker, this utility will be your best friend.
 
-### [Work recommendations](Work_recommendations)
+### [Contributing recommendations](Contributing_recommendations)
 
-Some guidelines for modifying the tracker.
+Some guidelines for making changes to the tracker.
