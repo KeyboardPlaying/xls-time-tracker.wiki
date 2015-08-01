@@ -32,7 +32,7 @@ You can have several rule sets. You need to define it in the `Cfg` tab and then 
 
 #### Codifying your absences
 
-When you wish a day not to be tracked (e.g. because you were absent), enter anything but a number in the `Rule set` column (e.g. column `B`).
+When you wish a day not to be tracked (e.g. because you were absent), you can leave the `B` column empty or enter anything but a number.
 
 ![Create your own codes to remember why you were absent.](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/screenshot-tuto-b-absence.png)
 

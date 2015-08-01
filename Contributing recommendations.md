@@ -32,6 +32,10 @@ For such cases, technical columns are hidden at the immediate right of the table
 
 Do not hesitate to insert new columns to calculate data you need. Please, also think of hiding these columns again before committing.
 
+### Macros
+
+This is forbidden for the time being: Excel sheets with macros have a tendency of being filtered by corporate firewalls. We want to keep this available to the many.
+
 ### Before committing
 
 * [ ] If you updated the profiles for your tests, reset them to their initial state.
