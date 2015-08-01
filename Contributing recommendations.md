@@ -37,11 +37,14 @@ Do not hesitate to insert new columns to calculate data you need. Please, also t
 * [ ] If you updated the profiles for your tests, reset them to their initial state.
 * [ ] Ensure grid is hidden, column and row headers are visible
 * [ ] Ensure the technical columns are hidden
-* [ ] Move selected range to A1
+* [ ] Reset selected ranges
+  * [ ] Cfg: `D2`
+  * [ ] Timesheet: `A1`
+  * [ ] Active sheet: Timesheet
 * [ ] Save again
 * [ ] Close the file and use the construct to deconstruct
 
-Now you're good to go. Go on and commit!
+Everything checked? You're good to go. Go on and commit!
 
 # Evolution leads
 

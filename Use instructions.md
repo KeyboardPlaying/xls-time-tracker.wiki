@@ -1,8 +1,17 @@
-> :construction: Sorry for the bit of wait
+# :construction: Sorry, this is still under construction...
+
+Need help until it is ready? Come ask your question on [the Gitter channel](https://gitter.im/KeyboardPlaying/xls-time-tracker)
 
 
 # :construction: TODO
 
 * [ ] Tracker description
-* [ ] Part time: duplicate a line
-* [ ] February 29<sup>th</sup>: duplicate a line
+  * [ ] Describe each section (rule set, time ratio, I/Os, pause, daily, monthly and yearly totals, graphs)
+* [ ] Uses of B columns
+  * [ ] Multiple rule sets
+  * [ ] Absence codes
+  * [ ] Time ratios
+* [ ] Entering the hours + pause
+* [ ] Duplicate a line
+  * [ ] Why? (split time, February 21<sup>th</sup>)
+  * [ ] How?

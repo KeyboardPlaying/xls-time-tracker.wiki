@@ -6,25 +6,50 @@ This tool was made for people who want to keep an eye on their time, either to h
 
 ## How to use the tracker
 
-### Basically
+### Quick start
 
 1. Download the [latest release](https://github.com/KeyboardPlaying/xls-time-tracker/releases/latest).
 
-1. Go to the `Cfg` tab to set the year and initialize your profile's specifics.
-> :construction: Insert screenshot here
+2. Go to the `Cfg` tab to set the year and initialize the rules that apply to you.  
+![A basic profile](screenshot-tuto-rule-set.png)
 
-2. Go to the `Timesheet` tab and enter your getting-in and getting-out times.
-> :construction: Insert screenshot here
+3. Go to the `Timesheet` tab and enter your getting-in and getting-out times.  
+![You can understand that, right?](screenshot-tuto-ins-outs.png)
 
-3. When you wish a day not to be tracked (e.g. because you were absent), enter anything but a number in the `Rule set` column (e.g. column `B`). If you were present only part time that day, set the `Time ratio` column (e.g. column `C`) accordingly (e.g. if you were at work only half the day, set it to `0.5`).
-> :construction: Insert screenshot here
+### Subtleties
+
+#### Pauses
+
+The tracker only allows you to seize two in times and out times a day (the main pause is expected to be lunchtime). For additional pauses (cigarette, coffee, ...), you can seize a pause time that will be deduced from your total that day.
+
+![You _are_ allowed pauses, right?](screenshot-tuto-pause.png)
+
+#### Multiple profiles
+
+You can have several rule sets. You need to define it in the `Cfg` tab and then the appropriate ID in column `B`.
+
+![Rule sets can be radically different.](screenshot-tuto-b-rule-set.png)
+
+#### Codifying your absences
+
+When you wish a day not to be tracked (e.g. because you were absent), enter anything but a number in the `Rule set` column (e.g. column `B`).
+
+![Create your own codes to remember why you were absent.](screenshot-tuto-b-absence.png)
+
+:bulb: You can create your own codes (e.g. `A` for absent, `H` for holidays, `S` for sick, `C` for child day, ...).
+
+#### Part-time day
+
+If you were present only part time a day, set the `Time ratio` column (e.g. column `C`) accordingly (e.g. if you were at work only half the day, set it to `0.5`).
+
+![Are you supposed to remain blocked at work all day everyday?](screenshot-tuto-c-time-ratio.png)
 
 ### Wut?
 
 Was that too fast for you? Do you need more details? Follow the links.
 
 * [Configure your tracker](Configuration_instructions)
-* [Use your tracker](Use_instructions)
+* [Use the tracker](Use_instructions)
 
 ## Contributing to the project
 

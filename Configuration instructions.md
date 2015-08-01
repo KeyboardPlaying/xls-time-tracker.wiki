@@ -1,23 +1,25 @@
 Some settings must be performed on the `Cfg` tab of the spreadsheet file.
 
+![The configuration tab](screenshot-cfg-tab.png)
+
 # General configuration
 
 ## Year
 
 The tracker shows one year at a time. This must be set here.
 
-> :construction: Insert screenshot here
+![Year configuration](screenshot-cfg-year.png)
 
-## Time ratios
+## Time ratio triggers
 
 The column `C` of the tracker is the time ratio (see [Use instructions](Use_instructions)). Some behaviors are controlled from this tab.
 
-> :construction: Insert screenshot here
+![Time ratio triggers](screenshot-cfg-timeratio-triggers.png)
 
-| Ratio | Description |
-| - | - |
+| Ratio                          | Description |
+| ------------------------------ | ----------- |
 | Half-day auto-switch threshold | The content of `C` column is calculated. If you began to type your spent time on a line and the total is below this ratio of expected time for the day, it will be set to half day instead of full day. You will remain able to override the time ratio. |
-| Pause deduction threshold | The minimal pause of the rule set will be deduced from your spent time only if the time ratio in column `C` is above this value. |
+| Pause deduction threshold      | The minimal pause of the rule set will be deduced from your spent time only if the time ratio in column `C` is above this value. |
 
 # Rule sets
 
@@ -25,7 +27,7 @@ The column `C` of the tracker is the time ratio (see [Use instructions](Use_inst
 
 The rule sets allow you to specify several constraints on how you are supposed to spend your time at work. The possible constraints were inspired from constraints we encountered in real life.
 
-> :construction: Insert screenshot here
+![Rule sets](screenshot-cfg-rule-sets.png)
 
 ## How to set up a rule set
 
@@ -42,22 +44,17 @@ Just fill the columns as you need.
 
 :bulb: `Rule set` and `Day length` are the only mandatory columns of a rule set for the time tracker to work.
 
-## How to set multiple rule sets
+## Why multiple rule sets?
 
 In most cases, one profile should be enough for your needs. So why are you allowed several? You may need them for various reasons. Among the reasons that caused us to consider them:
 
 * The day restrictions may change according to the day of the week or due to duty periods for instance.
 * You are a consultant intervening on several missions at a time.
 
-So set a name to know what the profile is related to and fill the rules accordingly.
+You can add as many profiles as you like but the ID must remain a sequential list of numbers.
 
-> :construction: Insert screenshot here
+![The profile IDs must be sequential](screenshot-cfg-rule-sets-ids.png)
 
 Once your rule set was created, you can apply it to a line in the time sheet by setting the associated ID in column `B`.
 
-> :construction: Insert screenshot here
-
-# :construction: TODO
-
-* [x] Profiles description
-* [ ] Cfg, technical fields
+![Easy to apply, ain't it?](screenshot-cfg-rule-set-apply.png)
