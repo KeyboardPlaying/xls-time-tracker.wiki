@@ -1,8 +1,8 @@
 **:chart_with_upwards_trend: The tracker**  
-[Contribute](https://github.com/KeyboardPlaying/xls-time-tracker) | [Download](https://github.com/KeyboardPlaying/xls-time-tracker/releases)
+[Fork](https://github.com/KeyboardPlaying/xls-time-tracker) | [Download](https://github.com/KeyboardPlaying/xls-time-tracker/releases)
 
 **:package: The construct**  
-[Contribute](https://github.com/KeyboardPlaying/xls-time-tracker-construct) | [Download](https://github.com/KeyboardPlaying/xls-time-tracker-construct/releases)
+[Fork](https://github.com/KeyboardPlaying/xls-time-tracker-construct) | [Download](https://github.com/KeyboardPlaying/xls-time-tracker-construct/releases)
 
 [![Join the chat at https://gitter.im/cyChop/xls-time-tracker][gitter-badge]][gitter-channel]
 
