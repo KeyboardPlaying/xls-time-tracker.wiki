@@ -11,10 +11,10 @@ This tool was made for people who want to keep an eye on their time, either to h
 1. Download the [latest release](https://github.com/KeyboardPlaying/xls-time-tracker/releases/latest).
 
 2. Go to the `Cfg` tab to set the year and initialize the rules that apply to you.  
-![A basic profile](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/ruleset.png)
+![A basic profile](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/ruleset.png)
 
 3. Go to the `Timesheet` tab and enter your getting-in and getting-out times.  
-![You can understand that, right?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/check-ins-outs.png)
+![You can understand that, right?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/check-ins-outs.png)
 
 ### Subtleties
 
@@ -22,19 +22,19 @@ This tool was made for people who want to keep an eye on their time, either to h
 
 The tracker only allows you to seize two in times and out times a day (the main pause is expected to be lunchtime). For additional pauses (cigarette, coffee, ...), you can seize a pause time that will be deduced from your total that day.
 
-![You _are_ allowed pauses, right?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/pause.png)
+![You _are_ allowed pauses, right?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/pause.png)
 
 #### Multiple profiles
 
 You can have several rule sets. You need to define it in the `Cfg` tab and then the appropriate ID in column `B`.
 
-![Rule sets can be radically different.](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/col-b-ruleset.png)
+![Rule sets can be radically different.](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/col-b-ruleset.png)
 
 #### Codifying your absences
 
 When you wish a day not to be tracked (e.g. because you were absent), you can leave the `B` column empty or enter anything but a number.
 
-![Create your own codes to remember why you were absent.](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/col-b-absence.png)
+![Create your own codes to remember why you were absent.](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/col-b-absence.png)
 
 :bulb: You can create your own codes (e.g. `A` for absent, `H` for holidays, `S` for sick, `C` for child day, ...).
 
@@ -42,7 +42,7 @@ When you wish a day not to be tracked (e.g. because you were absent), you can le
 
 If you were present only part time a day, set the `Time ratio` column (e.g. column `C`) accordingly (e.g. if you were at work only half the day, set it to `0.5`).
 
-![Are you supposed to remain blocked at work all day everyday?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/col-c-timeratio.png)
+![Are you supposed to remain blocked at work all day everyday?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/quickstart/col-c-timeratio.png)
 
 ### Wut?
 
