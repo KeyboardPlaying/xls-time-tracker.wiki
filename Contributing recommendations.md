@@ -6,7 +6,7 @@ In order to make collaboration easier, we think it best to always use the same v
 
 The main development is done using Microsoft Excel 2010, on Windows 7 x64 computer.
 
-![Excel version](screenshot-excel-version.png)
+![Excel version](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/excel-version.png)
 
 ## Development recommendations
 

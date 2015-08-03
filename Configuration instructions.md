@@ -1,6 +1,6 @@
 Some settings must be performed on the `Cfg` tab of the spreadsheet file.
 
-![The configuration tab](screenshot-cfg-tab.png)
+![The configuration tab](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/configuration/tab.png)
 
 # General configuration
 
@@ -8,13 +8,13 @@ Some settings must be performed on the `Cfg` tab of the spreadsheet file.
 
 The tracker shows one year at a time. This must be set here.
 
-![Year configuration](screenshot-cfg-year.png)
+![Year configuration](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/configuration/year.png)
 
 ## Time ratio triggers
 
 The column `C` of the tracker is the time ratio (see [Use instructions](Use_instructions)). Some behaviors are controlled from this tab.
 
-![Time ratio triggers](screenshot-cfg-timeratio-triggers.png)
+![Time ratio triggers](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/configuration/timeratio-triggers.png)
 
 | Ratio                          | Description |
 | ------------------------------ | ----------- |
@@ -27,7 +27,7 @@ The column `C` of the tracker is the time ratio (see [Use instructions](Use_inst
 
 The rule sets allow you to specify several constraints on how you are supposed to spend your time at work. The possible constraints were inspired from constraints we encountered in real life.
 
-![Rule sets](screenshot-cfg-rule-sets.png)
+![Rule sets](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/configuration/rulesets.png)
 
 ## How to set up a rule set
 
@@ -53,8 +53,8 @@ In most cases, one profile should be enough for your needs. So why are you allow
 
 You can add as many profiles as you like but the ID must remain a sequential list of numbers.
 
-![The profile IDs must be sequential](screenshot-cfg-rule-sets-ids.png)
+![The profile IDs must be sequential](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/configuration/rulesets-ids.png)
 
 Once your rule set was created, you can apply it to a line in the time sheet by setting the associated ID in column `B`.
 
-![Easy to apply, ain't it?](screenshot-cfg-rule-set-apply.png)
+![Easy to apply, ain't it?](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/configuration/ruleset-apply.png)
