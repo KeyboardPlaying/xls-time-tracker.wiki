@@ -22,7 +22,17 @@ If a number is supplied on column `B`, the tracker will apply the corresponding 
 
 If any other value is set, the timesheet will consider this line as a non-worked day.
 
-##### Codifying your absences
+##### In the monthly summaries
+
+By default, the monthly summary takes all rule sets into account. If you want to focus on only one rule set, you just need to set the corresponding number in column `B` on the corresponding summary.
+
+:construction: insert screenshot here
+
+##### In the header
+
+If you specify a rule set number in `B2` and have not modified the monthly summary lines, this rule set number will be applied to all summaries, thus providing you with a view for that specific rule set.
+
+##### :bulb: Codifying your absences
 
 Since you can use any non-number value to mark a day as non-worked, you can use letters to remember why this day was not worked. This is of course entirely up to you but here are some suggestions:
 
@@ -38,6 +48,8 @@ Since you can use any non-number value to mark a day as non-worked, you can use 
 
 #### Column `C`: time ratio
 
+##### Main use
+
 This column can be used to specify when you are not present at work a full day. You just need to adapt the value. Some examples:
 
 |       Value       | Represents                        |
@@ -47,6 +59,20 @@ This column can be used to specify when you are not present at work a full day. 
 |       `1/2`       | Other representation for half day |
 
 <sub><sup>1</sup> Decimal separator depends on your local settings.</sup>
+
+##### In the header: planning the future
+
+By default, days in the future are not taken into account in the calculations. This is to avoid the sum for the month being negative only because you have not logged in the next three weeks yet.
+
+> :construction: insert annotated screenshot here
+
+Yet you may wish to see what times you can get in or out to make the end of month (say, you had to leave early yesterday and now you want to know how to adapt your time for the next few days to get back on track). This would be  difficult in the current state.
+
+> :construction: insert annotated screenshot here
+
+This can be easily performed by unchecking cell `C2`, thus disabling the control on future dates:
+
+> :construction: insert annotated screenshot here
 
 ### Columns `D:H`: your check-ins and -outs
 
@@ -78,26 +104,13 @@ You need to calculate the sum of this pause time yourself and enter it in this c
 * Column `R`: the time you are expected to have logged since the beginning of the year.
 * Columns `S:T`: the difference between the two (positive if you logged more than the expected, negative otherwise).
 
-### Columns `AA:AB`: graphical statements
+### Columns `AC:AD`: graphical statements
 
 These columns are a quick representation of the daily and monthly difference between logged and expected.
 
-* Column `AA`: daily.
-* Column `AB`: monthly.
+* Column `AC`: daily.
+* Column `AD`: monthly.
 
-## Planning the future
-
-By default, days in the future are not taken into account in the calculations. This is to avoid the sum for the month being negative only because you have not logged in the next three weeks yet.
-
-> :construction: insert annotated screenshot here
-
-Yet you may wish to see what times you can get in or out to make the end of month (say, you had to leave early yesterday and now you want to know how to adapt your time for the next few days to get back on track). This would be  difficult in the current state.
-
-> :construction: insert annotated screenshot here
-
-This can be easily performed by unchecking cell `C2`, thus disabling the control on future dates:
-
-> :construction: insert annotated screenshot here
 
 # :construction: TODO
 

@@ -33,14 +33,16 @@ The rule sets allow you to specify several constraints on how you are supposed t
 
 Just fill the columns as you need.
 
-| Column name  | Mandatory | Description |
-| :----------- | :-------: | :---------- |
-| `Rule set`   |   **Y**   | The ID for the rule set. To work properly, the IDs must be sequential integers. |
-| `Name`       |     N     | A name for the rule set. Has no effect whatsoever on the worksheet. |
-| `Day length` |   **Y**   | The number of hours you should work each day. |
-| `Min. pause` |     N     | If the pause is mandatory, you can set the minimal length here. It will be deduced from total if you don't take a pause at Midday. If you do take a pause but it is shorter than the minimum you set here, this value will be used instead. |
-| `Not before` |     N     | You can arrive before this hour, but that time will not be counted. |
-| `Not after`  |     N     | You can leave after this hour, but that time will not be counted. |
+| Column name     | Mandatory | Description |
+| :-------------- | :-------: | :---------- |
+| `Rule set`      |   **Y**   | The ID for the rule set. To work properly, the IDs must be sequential integers. |
+| `Name`          |     N     | A name for the rule set. Has no effect whatsoever on the worksheet. |
+| `Day length`    |   **Y**   | The number of hours you should work each day. |
+| `Min. pause`    |     N     | If the pause is mandatory, you can set the minimal length here. It will be deduced from total if you don't take a pause at Midday. If you do take a pause but it is shorter than the minimum you set here, this value will be used instead. |
+| `Arrive before` |     N     | You should not arrive after this hour. The computed time will not change if you don't, but your arrival time will be displayed in red. |
+| `Counted from`  |     N     | You can arrive before this hour, but that time will not be counted. |
+| `Leave after`   |     N     | You should not leave before this hour. The computed time will not change if you don't, but your leaving time will be displayed in red. |
+| `Counted to`    |     N     | You can leave after this hour, but that time will not be counted. |
 
 :bulb: `Rule set` and `Day length` are the only mandatory columns of a rule set for the time tracker to work.
 
