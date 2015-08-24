@@ -111,6 +111,49 @@ These columns are a quick representation of the daily and monthly difference bet
 * Column `AC`: daily.
 * Column `AD`: monthly.
 
+## Migrating from a version to another
+
+Migrating from one version of the tracker to another is easy: you should copy range `B3:H379`<sup>1</sup> and paste in the same position on the new sheet.
+
+:bulb: New versions may have changed the formatting. If you want to be sure to benefit from all the latest changes, we recommend using the `Paste special > Formulas` (see screenshot below). You should also restrict the range to what has already been filled in.
+
+![Paste special > Formulas](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/migration-paste-special.png)
+
+<small><sup>1</sup> Assuming you did not insert new lines</small>
+
+<small>:bulb: This paragraph is concerned with versions 2.0+ of the time tracker.</small>
+
+## Duplicating a line
+
+### Why would you want to do this?
+
+#### This is an odd year
+
+The tracker sheet does not have a line for February 29<sup>th</sup> but you can easily add one by duplicating the line for February 28<sup>th</sup> and changing the date.
+
+#### You had part times
+
+When you work for several client, you may be at one on the morning and another on the afternoon. You can duplicate the line for that day, set a different rule set for each and specify a `0.5` day length ratio on both.
+
+![Part time](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/duplicate-part-time.png)
+
+#### You want per-rule set summaries
+
+Duplicate a summary line and specify a different rule set on each.
+
+![Separate summaries](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/duplicate-summaries.png)
+
+### Why would you want to _avoid_ this?
+
+Duplicating lines will make migrating your document a pain. You will need to reproduce all these duplications in the target before pasting the data from your old sheet. This might be manageable if you only added a line because this is an odd year, but I do not envy you if you wanted to follow all part-time missions in a single file.
+
+### How would you do this?
+
+1. Select the line you want to copy.
+2. Select the line above which you want to insert the duplicate.
+3. Right click the row header line and click `Insert Copied Cells`.  
+![Insert copied line](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/duplicate-line-paste.png)
+4. _Voilà!_ Now you are free to edit the date, rule set or whatever you need.
 
 # :construction: TODO
 
@@ -118,10 +161,6 @@ These columns are a quick representation of the daily and monthly difference bet
 * [x] Future planification
 * [x] Uses of B columns
 * [x] Time ratios
-* [ ] Duplicate a line
-  * [ ] Why?
-    * Time split between several missions.
-    * Adding the line missing for February 29<sup>th</sup>.
-  * [ ] Warning: migration from an existing version will require work.
-  * [ ] How?
+* [x] Migrating from a version to another
+* [x] Duplicate a line
 * [ ] Add missing screenshots
