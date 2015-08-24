@@ -6,7 +6,7 @@ Need help until it is ready? Come ask your question on [the Gitter channel](http
 
 See the  sections below for information on each section.
 
-> :construction: insert annotated screenshot here
+![Areas](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/areas-annotated.png)
 
 ### Columns `A:C`: day information
 
@@ -26,7 +26,9 @@ If any other value is set, the timesheet will consider this line as a non-worked
 
 By default, the monthly summary takes all rule sets into account. If you want to focus on only one rule set, you just need to set the corresponding number in column `B` on the corresponding summary.
 
-:construction: insert screenshot here
+![Summary, no rule set specified](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/areas-summary-ruleset-off.png)
+
+![Summary, rule set specified](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/areas-summary-ruleset-on.png)
 
 ##### In the header
 
@@ -64,15 +66,13 @@ This column can be used to specify when you are not present at work a full day. 
 
 By default, days in the future are not taken into account in the calculations. This is to avoid the sum for the month being negative only because you have not logged in the next three weeks yet.
 
-> :construction: insert annotated screenshot here
-
 Yet you may wish to see what times you can get in or out to make the end of month (say, you had to leave early yesterday and now you want to know how to adapt your time for the next few days to get back on track). This would be  difficult in the current state.
 
-> :construction: insert annotated screenshot here
+![Future planification disabled](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/future-off.png)
 
 This can be easily performed by unchecking cell `C2`, thus disabling the control on future dates:
 
-> :construction: insert annotated screenshot here
+![Future planification enabled](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/future-on.png)
 
 ### Columns `D:H`: your check-ins and -outs
 
@@ -154,13 +154,3 @@ Duplicating lines will make migrating your document a pain. You will need to rep
 3. Right click the row header line and click `Insert Copied Cells`.  
 ![Insert copied line](https://github.com/KeyboardPlaying/xls-time-tracker/wiki/img/screenshot/use/duplicate-line-paste.png)
 4. _Voilà!_ Now you are free to edit the date, rule set or whatever you need.
-
-# :construction: TODO
-
-* [x] Describe each section
-* [x] Future planification
-* [x] Uses of B columns
-* [x] Time ratios
-* [x] Migrating from a version to another
-* [x] Duplicate a line
-* [ ] Add missing screenshots
