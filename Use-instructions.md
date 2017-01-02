@@ -60,7 +60,7 @@ This column can be used to specify when you are not present at work a full day. 
 | `0.5`<sup>1</sup> | Half day                          |
 |       `1/2`       | Other representation for half day |
 
-<sub><sup>1</sup> Decimal separator depends on your local settings.</sup>
+<sub><sup>1</sup> Decimal separator depends on your locale settings.</sup>
 
 ##### In the header: planning the future
 
