@@ -49,7 +49,7 @@ If you were present only part time a day, set the `Time ratio` column (e.g. colu
 Was that too fast for you? Do you need more details? Follow the links.
 
 * [Configure your tracker](Configuration_instructions)
-* [Use the tracker](Use_instructions)
+* [Use the tracker](Use-instructions)
 
 ## Contributing to the project
 
